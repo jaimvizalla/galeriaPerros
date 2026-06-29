@@ -4,33 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section>
-        <h2>Galeria de Perros</h2>
-        <div>
-            <button>Mas imagenes</button>
-            <button>Borrar historial</button>
+    <section class = "soyPrincipal">
+        <h2 class = "soyTitulo">Galeria de Perros</h2>
+        <div class="soyBotones">
+            <button id = "btnMas">Mas imagenes</button>
+            <button id = "btnBorrar">Borrar historial</button>
         </div>
 
-        <p></p>
+        <p id = "contador"></p>
 
-        <div>
+        <div class = "soyGaleria">
             <figure>
-                <img>
-                <figcaption></figcaption>
+                <img id = "img1" src="" alt="Perro 1">
+                <figcaption id = "fig1"></figcaption>
             </figure>
             <figure>
-                <img>
-                <figcaption></figcaption>
+                <img id = "img2" src="" alt = "Perro 2">
+                <figcaption id = "fig2"></figcaption>
             </figure>
             <figure>
-                <img>
-                <figcaption></figcaption>
+                <img id = "img3" src = "" alt="Perro 3">
+                <figcaption id = "fig3"></figcaption>
             </figure>
         </div>
-        <h3>historial</h3>
-        <div></div>
+        <h3 class = "soySubtitulo">historial</h3>
+        <div id = "historial" class = "soyHistorial"></div>
     </section>
 </body>
 </html>
