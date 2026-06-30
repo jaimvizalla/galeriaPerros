@@ -11,7 +11,7 @@ body{
     justify-content: center;
     align-items: flex-start;
     padding: 40px 20px;
-    fony-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
 }
 .soyPrincipal{
     width: 60%;
@@ -25,4 +25,36 @@ body{
     text-align: center;
     padding-bottom: 20px;
     color: #2d5016;
+}
+.soyBotones{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    color:white;
+}
+#btnMas{
+    background-color: #2d5016;
+}
+#btnMas:hover{
+    background-color: #1a3009;
+}
+#btnBorrar{
+    background-color: #cc3333;
+}
+#btnBorrar:hover{
+    background-color: #991111;
+}
+#contador{
+    text-align: center;
+    color:#555;
+    margin-bottom:15px;
+    font-size:14px;
 }
